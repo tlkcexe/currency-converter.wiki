@@ -1,0 +1,1 @@
+Welcome to the Currency Converter Wiki. Here you can find technical details about our architecture and team.
